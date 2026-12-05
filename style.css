@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Armário Nicho para Tanque com Rodinhas - Landing Page Styles
+   Front-End Sênior & CRO (Conversion Rate Optimization)
+   ========================================================================== */
+
+/* Configuração de Rolagem Suave */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Background Grid Pattern Sutil para o Hero */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.15) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Pulsação Suave no Botão de Conversão Principal */
+@keyframes pulseGentle {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.5);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 10px rgba(22, 163, 74, 0);
+  }
+}
+
+.animate-pulse-gentle {
+  animation: pulseGentle 2.6s infinite ease-in-out;
+}
+
+/* Interação nos botões de CTA */
+.cta-scroll-btn {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Accordion Transitions */
+.faq-item {
+  transition: all 0.25s ease-in-out;
+}
+
+.faq-item:hover {
+  border-color: #cbd5e1;
+}
+
+.faq-answer {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faq-btn:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
+/* Transição do Sticky Mobile Bar */
+#sticky-mobile-cta {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Efeito de brilho em cards e botões */
+.shadow-glow {
+  box-shadow: 0 10px 25px -5px rgba(22, 163, 74, 0.4), 0 8px 10px -6px rgba(22, 163, 74, 0.2);
+}
+
+/* Ajustes de foco para acessibilidade */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
+/* Redução de movimento para usuários que preferem menos animação */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-pulse-gentle,
+  .animate-ping,
+  .reveal-on-scroll {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ==========================================================================
+   Animações de Rolagem (Scroll Reveal Animations - Fade-in e Slide-up)
+   ========================================================================== */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), 
+              transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.fade-in {
+  transform: translateY(0);
+}
+
+.reveal-on-scroll.scale-up {
+  transform: scale(0.96) translateY(24px);
+}
+
+.reveal-on-scroll.slide-right {
+  transform: translateX(-30px);
+}
+
+.reveal-on-scroll.slide-left {
+  transform: translateX(30px);
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1) translateX(0);
+}
+
+/* Delays escalonados para efeito cascata */
+.delay-100 { transition-delay: 100ms; }
+.delay-150 { transition-delay: 150ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* Moldura e brilho do vídeo demonstrativo */
+.video-showcase-glow {
+  box-shadow: 0 20px 50px -10px rgba(15, 23, 42, 0.25), 
+              0 0 30px -5px rgba(2, 132, 199, 0.2);
+}
+
+

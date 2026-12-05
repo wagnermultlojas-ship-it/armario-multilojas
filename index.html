@@ -1,261 +1,1195 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Armário Nicho para Tanque com Rodinhas | MultiLojas</title>
-<meta name="description" content="Armário para tanque com rodinhas em MDF 15 mm branco. Esconde canos e produtos de limpeza, sem furar parede. Frete grátis para São Paulo capital. Pix, boleto ou 3x sem juros.">
-<meta property="og:title" content="Armário Nicho para Tanque com Rodinhas | MultiLojas">
-<meta property="og:description" content="Lavanderia organizada, sem bagunça embaixo do tanque. R$ 199,90 no Pix ou 3x sem juros.">
-<meta property="og:image" content="hero-lavanderia.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armário Nicho para Tanque com Rodinhas | Lavanderia Organizada e Sem Bagunça</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Esconda a bagunça debaixo do tanque e organize galões de até 38kg com o Armário Nicho Móvel em MDF/MDP 15mm. Compre com segurança e garantia incondicional de 30 dias!">
+  <meta name="keywords" content="armário para tanque, nicho lavanderia com rodinhas, organizador lavanderia, armário embaixo do tanque, armário mdf lavanderia">
+  <meta property="og:title" content="Armário Nicho para Tanque com Rodinhas | Transforme sua Lavanderia">
+  <meta property="og:description" content="Aproveite o espaço embaixo do tanque sem reformas. Suporta 38kg, rodinhas práticas e puxador em alumínio.">
+  <meta property="og:type" content="product">
+  <meta name="theme-color" content="#0284c7">
 
-<!-- PIXEL DA META: colar aqui o código do pixel quando tiver -->
-<!-- PIXEL DO TIKTOK: colar aqui o código do pixel quando tiver -->
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230284c7'><path d='M4 4h16v16H4V4zm2 2v12h12V6H6zm2 2h8v2H8V8zm0 4h8v2H8v-2z'/></svg>">
 
-<style>
-  :root{
-    --verde:#0a7c3a; --verde-escuro:#075c2b; --zap:#25D366;
-    --texto:#1f2328; --suave:#5b6470; --fundo:#f6f4f0; --borda:#e7e2da;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--texto);background:#fff;line-height:1.55}
-  img{max-width:100%;display:block}
-  a{color:var(--verde)}
-  .faixa{background:#111;color:#fff;text-align:center;font-size:14px;padding:9px 12px}
-  .faixa strong{color:#7ee2a1}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
-  section{padding:44px 0}
-  h1{font-size:30px;line-height:1.2;margin:0 0 12px}
-  h2{font-size:24px;line-height:1.25;margin:0 0 18px;text-align:center}
-  .sub{color:var(--suave);font-size:17px;margin:0 0 18px}
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  /* topo */
-  .topo{display:grid;grid-template-columns:1fr;grid-template-areas:"titulo" "imagem" "compra";gap:14px;padding-top:22px}
-  .titulo{grid-area:titulo}.imagem{grid-area:imagem}.compra{grid-area:compra}
-  .topo .foto{border-radius:16px;overflow:hidden}
-  .topo .foto img{width:100%;height:54vh;max-height:520px;object-fit:cover;object-position:20% 70%}
-  .legenda{font-size:14px;color:var(--suave);text-align:center;margin:8px 0 0}
-  .preco-de{color:var(--suave);font-size:16px}
-  .preco-de s{color:#a33}
-  .preco{font-size:40px;font-weight:bold;color:var(--verde);margin:2px 0}
-  .preco small{font-size:16px;color:var(--suave);font-weight:normal}
-  .formas{font-size:15px;margin:8px 0 18px}
-  .btn{display:block;text-align:center;text-decoration:none;font-weight:bold;border-radius:10px;padding:17px 14px;font-size:17px;margin:10px 0}
-  .btn-principal{background:var(--verde);color:#fff}
-  .btn-principal:hover{background:var(--verde-escuro)}
-  .btn-secundario{background:#fff;color:var(--verde);border:2px solid var(--verde);font-size:15px;padding:14px}
-  .btn-zap{background:var(--zap);color:#fff}
-  .selos{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--suave);margin-top:14px}
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+            },
+            cta: {
+              DEFAULT: '#16a34a',
+              hover: '#15803d',
+              dark: '#166534',
+              light: '#dcfce7',
+            },
+            mp: {
+              blue: '#009ee3',
+            }
+          },
+          boxShadow: {
+            'glow': '0 0 25px -5px rgba(22, 163, 74, 0.4)',
+            'soft': '0 10px 30px -5px rgba(0, 0, 0, 0.05)',
+            'card': '0 4px 20px -2px rgba(0, 0, 0, 0.08)',
+          }
+        }
+      }
+    }
+  </script>
 
-  /* dor e solução */
-  .fundo{background:var(--fundo)}
-  .duas{display:grid;grid-template-columns:1fr;gap:16px}
-  .cartao{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:20px}
-  .cartao h3{margin:0 0 10px;font-size:18px}
-  .cartao ul{margin:0;padding-left:20px}
-  .cartao li{margin:6px 0}
-
-  /* ficha */
-  table{width:100%;border-collapse:collapse;max-width:620px;margin:0 auto}
-  td{padding:11px 10px;border-bottom:1px solid var(--borda);font-size:15px}
-  td:first-child{color:var(--suave);width:45%}
-
-  /* depoimentos */
-  .depos{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
-  .depo{flex:1 1 300px;max-width:360px;background:#fff;border:1px solid var(--borda);border-radius:14px;overflow:hidden}
-  .depo div{padding:14px}
-  .estrelas{color:#f5a623;font-size:19px;margin:0}
-  .depo p{margin:6px 0}
-  .quem{font-size:13px;color:var(--suave)}
-  .nota-depo{text-align:center;color:var(--suave);font-size:14px;margin:-8px 0 20px}
-
-  /* frete */
-  .frete{max-width:620px;margin:0 auto;text-align:center;border:2px dashed var(--verde);border-radius:14px;padding:22px;background:#fff}
-  .frete .grande{font-size:20px;font-weight:bold;margin:0 0 6px}
-
-  /* garantia */
-  .garantia{max-width:680px;margin:0 auto;text-align:center}
-  .garantia .selo{display:inline-block;background:var(--verde);color:#fff;border-radius:50%;width:96px;height:96px;line-height:1.1;padding-top:26px;font-weight:bold;margin-bottom:12px}
-
-  /* perguntas */
-  details{max-width:720px;margin:0 auto 10px;background:#fff;border:1px solid var(--borda);border-radius:12px;padding:14px 16px}
-  summary{cursor:pointer;font-weight:bold}
-  details p{margin:10px 0 0;color:var(--suave)}
-
-  /* final */
-  .final{text-align:center;max-width:520px;margin:0 auto}
-
-  footer{background:#111;color:#bbb;font-size:13px;padding:26px 0 90px;text-align:center}
-  footer a{color:#ddd}
-  .zap-fixo{position:fixed;right:16px;bottom:16px;background:var(--zap);color:#fff;text-decoration:none;font-weight:bold;border-radius:40px;padding:14px 18px;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:15px;z-index:10}
-
-  @media (min-width:860px){
-    .topo{grid-template-columns:1.05fr 1fr;grid-template-areas:"imagem titulo" "imagem compra";column-gap:36px;align-items:start}
-    .titulo{align-self:end}
-    .topo .foto img{height:auto;max-height:none}
-    h1{font-size:36px}
-    .duas{grid-template-columns:1fr 1fr}
-  }
-</style>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  <!-- PIXEL DA META: colar aqui -->
+  <!-- PIXEL DO TIKTOK: colar aqui -->
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans flex flex-col min-h-screen">
 
-<div class="faixa">🚚 <strong>Frete grátis para São Paulo capital</strong> · Pix, boleto ou 3x sem juros</div>
-
-<!-- TOPO -->
-<div class="wrap">
-  <div class="topo">
-    <div class="titulo">
-      <h1>Lavanderia organizada, sem bagunça embaixo do tanque</h1>
-      <p class="sub">Armário Nicho para Tanque com Rodinhas: esconde canos e produtos de limpeza, sem furar parede e sem chamar marceneiro.</p>
-    </div>
-    <div class="imagem">
-      <div class="foto"><img src="hero-lavanderia.jpg" alt="Lavanderia organizada com o armário nicho com rodinhas da MultiLojas" width="1080" height="1350"></div>
-      <p class="legenda">Use embaixo do tanque ou solto pela lavanderia: as rodinhas levam o armário para onde você precisar.</p>
-    </div>
-    <div class="compra">
-      <div class="preco-de">de <s>R$ 297,90</s> por</div>
-      <div class="preco">R$ 199,90 <small>no Pix</small></div>
-      <div class="formas">ou em até <strong>3x de R$ 66,63 sem juros</strong> no cartão</div>
-      <a class="btn btn-principal" href="https://www.asaas.com/000/c/aoh04aq8m336hq4p">COMPRAR À VISTA (PIX)</a>
-      <a class="btn btn-secundario" href="https://www.asaas.com/000/c/oy4aqzm216sk8id3">PARCELAR EM 3X SEM JUROS NO CARTÃO</a>
-      <div class="selos">
-        <span>✅ Fábrica própria</span>
-        <span>🔒 Pagamento seguro</span>
-        <span>🛡️ 30 dias de garantia</span>
-      </div>
-    </div>
+  <!-- BARRA DE AVISO SUPERIOR -->
+  <div class="bg-black text-amber-300 text-xs sm:text-sm py-2 px-4 text-center font-bold flex items-center justify-center gap-2 border-b border-amber-500/30">
+    <span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+    <span>🚚 <strong>FRETE GRÁTIS PARA SÃO PAULO CAPITAL</strong> • R$ 199,90 no Pix ou 3x de R$ 66,63 sem juros no cartão</span>
   </div>
-</div>
 
-<!-- DOR E SOLUÇÃO -->
-<section class="fundo">
-  <div class="wrap">
-    <h2>Chega de produto espalhado pelo chão da lavanderia</h2>
-    <div class="duas">
-      <div class="cartao">
-        <h3>😩 Sem o armário</h3>
-        <ul>
-          <li>Canos e sifão aparecendo embaixo do tanque</li>
-          <li>Sabão, amaciante e balde jogados no chão</li>
-          <li>Difícil limpar atrás e embaixo do tanque</li>
-          <li>Lavanderia com cara de bagunça</li>
-        </ul>
-      </div>
-      <div class="cartao">
-        <h3>😍 Com o armário</h3>
-        <ul>
-          <li>Canos escondidos e tudo guardado num lugar só</li>
-          <li>Rodinhas: você puxa o armário e limpa em segundos</li>
-          <li>Sem furar parede e sem marceneiro</li>
-          <li>Lavanderia limpa, bonita e organizada</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FICHA TÉCNICA -->
-<section>
-  <div class="wrap">
-    <h2>Ficha técnica</h2>
-    <table>
-      <tr><td>Material</td><td>MDF 15 mm</td></tr>
-      <tr><td>Cor</td><td>Branco fosco, bordas em PVC</td></tr>
-      <tr><td>Medidas (altura x largura x profundidade)</td><td>78,5 x 47 x 33 cm</td></tr>
-      <tr><td>Peso suportado</td><td>Até 38 kg</td></tr>
-      <tr><td>Acompanha</td><td>4 rodinhas, puxador de alumínio, ferragens e manual</td></tr>
-      <tr><td>Montagem</td><td>Simples, feita em casa com chave de fenda</td></tr>
-    </table>
-    <p style="text-align:center;color:var(--suave);font-size:14px;margin-top:14px">Antes de comprar, meça o espaço embaixo do seu tanque: o armário precisa de 47 cm de largura e 33 cm de profundidade.</p>
-  </div>
-</section>
-
-<!-- DEPOIMENTOS REAIS -->
-<section class="fundo">
-  <div class="wrap">
-    <h2>Quem comprou, aprovou</h2>
-    <p class="nota-depo">Fotos reais de clientes · avaliações do nosso anúncio no Mercado Livre</p>
-    <div class="depos">
-      <div class="depo">
-        <img src="avaliacao-2.jpg" alt="Foto de cliente: armário embaixo do tanque" loading="lazy">
+  <!-- NAVEGAÇÃO / LOGO E SEGURANÇA -->
+  <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-lg bg-primary-600 flex items-center justify-center text-white shadow-sm font-black text-lg">
+          M
+        </div>
         <div>
-          <p class="estrelas">★★★★☆</p>
-          <p>"Bom. Cumpre o que promete. Esconde a bagunça..."</p>
-          <p class="quem">Cliente Mercado Livre · Brasil</p>
+          <span class="font-extrabold text-slate-900 tracking-tight text-lg">Multi<span class="text-primary-600">Lojas</span></span>
+          <span class="hidden sm:inline-block text-[10px] uppercase font-bold tracking-wider text-slate-400 ml-2 border-l border-slate-300 pl-2">Organização Inteligente</span>
         </div>
       </div>
-      <div class="depo">
-        <img src="avaliacao-1.jpg" alt="Foto de cliente: armário ao lado da bancada" loading="lazy">
+
+      <div class="flex items-center gap-4 sm:gap-6">
+        <div class="hidden md:flex items-center gap-2 text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1.5 rounded-full">
+          <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+          </svg>
+          Compra 100% Protegida
+        </div>
+
+        <a href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" target="_blank" rel="noopener noreferrer" class="btn-checkout bg-cta hover:bg-cta-hover text-white text-xs sm:text-sm font-bold py-2.5 px-4 sm:px-5 rounded-lg transition-all shadow-md hover:shadow-lg flex items-center gap-2 transform active:scale-95">
+          <span>COMPRAR AGORA</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="relative bg-gradient-to-b from-white via-primary-50/30 to-slate-50 pt-8 sm:pt-14 pb-14 sm:pb-20 border-b border-slate-200 overflow-hidden">
+      <!-- Elemento de fundo decorativo -->
+      <div class="absolute inset-0 bg-grid-pattern opacity-5 pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          
+          <!-- Coluna de Texto (Copy Persuasivo) -->
+          <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+            
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-amber-500/40 text-amber-300 text-xs sm:text-sm font-extrabold tracking-wide shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+              🚚 FRETE GRÁTIS PARA SÃO PAULO CAPITAL
+            </div>
+
+            <!-- Headline Transformacional -->
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 leading-[1.15] tracking-tight">
+              Transforme a Organização da Sua Lavanderia <span class="text-primary-600 underline decoration-primary-200 decoration-wavy">em Poucos Minutos</span>
+            </h1>
+
+            <!-- Subheadline explicativa e orientada a benefício -->
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Esconda de vez a bagunça debaixo do tanque e proteja galões de até <strong>38 kg</strong>. O <strong>Armário Nicho com Rodinhas</strong> aproveita 100% daquele espaço morto, sem furar paredes e tornando a faxina do chão incrivelmente rápida.
+            </p>
+
+            <!-- Lista de destaques imediatos -->
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 pb-2 text-left max-w-lg mx-auto lg:mx-0 text-xs sm:text-sm text-slate-700">
+              <li class="flex items-center gap-2 bg-white/80 border border-slate-200/80 p-2 rounded-md shadow-xs">
+                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span><strong>Suporta até 38 kg</strong> de peso bruto</span>
+              </li>
+              <li class="flex items-center gap-2 bg-white/80 border border-slate-200/80 p-2 rounded-md shadow-xs">
+                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span><strong>MDF/MDP 15mm</strong> + Fita PVC</span>
+              </li>
+              <li class="flex items-center gap-2 bg-white/80 border border-slate-200/80 p-2 rounded-md shadow-xs">
+                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span><strong>Rodinhas resistentes:</strong> puxe sem esforço</span>
+              </li>
+              <li class="flex items-center gap-2 bg-white/80 border border-slate-200/80 p-2 rounded-md shadow-xs">
+                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span><strong>Puxador em perfil de alumínio</strong></span>
+              </li>
+            </ul>
+
+            <!-- CTA Principal do Hero -->
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" target="_blank" rel="noopener noreferrer" class="btn-checkout w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-cta hover:bg-cta-hover text-white text-lg font-extrabold py-4 px-8 rounded-xl shadow-glow hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 text-center animate-pulse-gentle">
+                <span>COMPRAR À VISTA NO PIX • R$ 199,90</span>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+              <a href="https://www.asaas.com/000/c/oy4aqzm216sk8id3" target="_blank" rel="noopener noreferrer" class="btn-checkout w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white border-2 border-primary-600 text-primary-700 hover:bg-primary-50 text-sm sm:text-base font-extrabold py-3.5 px-6 rounded-xl transition-all text-center">
+                <span>OU 3X DE R$ 66,63 SEM JUROS NO CARTÃO</span>
+              </a>
+            </div>
+
+            <!-- Micro-garantias abaixo do CTA -->
+            <div class="flex items-center justify-center lg:justify-start gap-4 sm:gap-6 text-xs text-slate-500 pt-1">
+              <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                <span>30 Dias de Garantia</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                <span>Checkout Seguro Asaas</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>Envio c/ Manual Completo</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Coluna Visual do Produto (Galeria Interativa com Fotos Reais) -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative mx-auto max-w-sm sm:max-w-md bg-white p-4 rounded-3xl shadow-card border border-slate-100">
+              
+              <!-- Selo Flutuante de Capacidade -->
+              <div class="absolute -top-3 -right-3 sm:-right-4 bg-emerald-600 text-white font-extrabold text-xs sm:text-sm px-3.5 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 border-2 border-white z-10">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                Suporta até 38 KG
+              </div>
+
+              <!-- Selo Flutuante de Material -->
+              <div class="absolute -bottom-3 -left-3 sm:-left-4 bg-slate-900 text-white font-bold text-xs px-3.5 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 border-2 border-white z-10">
+                <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+                MDF/MDP 15mm Branco Fosco
+              </div>
+
+              <!-- Imagem Principal com Zoom Suave -->
+              <div class="relative bg-slate-100 rounded-2xl overflow-hidden aspect-[4/5] flex items-center justify-center border border-slate-200/80 shadow-inner group">
+                <img 
+                  id="hero-main-img" 
+                  src="hero-lavanderia.jpg" 
+                  alt="Armário Nicho para Tanque com Rodinhas em MDF/MDP 15mm Branco na lavanderia" 
+                  class="w-full h-full object-cover transition-all duration-500 transform group-hover:scale-105"
+                >
+                
+                <!-- Tag de Foto Real Dinâmica -->
+                <div id="hero-img-badge" class="absolute top-3 left-3 bg-slate-900/85 backdrop-blur-md text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-md flex items-center gap-1.5 border border-white/10 z-10">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span id="hero-img-badge-text">Imagem ilustrativa • Na Lavanderia</span>
+                </div>
+
+                <!-- Indicador de Medidas Integrado -->
+                <div class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-md text-slate-800 text-[11px] font-extrabold px-2.5 py-1 rounded-lg shadow-md border border-slate-200 flex items-center gap-1 z-10">
+                  <svg class="w-3.5 h-3.5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"/></svg>
+                  <span>78,5 x 47 x 33 cm</span>
+                </div>
+              </div>
+
+              <!-- Mini-Galeria Interativa (Clique para Alternar o Ângulo) -->
+              <div class="mt-3">
+                <div class="text-[11px] font-bold text-slate-500 mb-1.5 flex items-center justify-between">
+                  <span>Toque para ver outros ângulos:</span>
+                  <span class="text-primary-600 font-semibold">+2 fotos reais de clientes</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2" id="hero-gallery-thumbs">
+                  
+                  <!-- Miniatura 1: No Tanque -->
+                  <button type="button" data-src="hero-lavanderia.jpg" data-badge="Imagem ilustrativa • Na Lavanderia" class="gallery-thumb-btn ring-2 ring-primary-600 rounded-xl overflow-hidden aspect-square bg-slate-100 border border-slate-200 relative group transition-all">
+                    <img src="hero-lavanderia.jpg" alt="Armário Nicho na lavanderia" class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                    <span class="absolute inset-x-0 bottom-0 bg-slate-900/85 text-[9px] font-bold text-white py-0.5 text-center block">Na Lavanderia</span>
+                  </button>
+
+                  <!-- Miniatura 2: Na Lavanderia -->
+                  <button type="button" data-src="avaliacao-2.jpg" data-badge="Foto Real de Cliente • Embaixo do Tanque" class="gallery-thumb-btn opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-square bg-slate-100 border border-slate-200 relative group transition-all">
+                    <img src="avaliacao-2.jpg" alt="Foto de cliente: armário embaixo do tanque" class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                    <span class="absolute inset-x-0 bottom-0 bg-slate-900/85 text-[9px] font-bold text-white py-0.5 text-center block">No Tanque</span>
+                  </button>
+
+                  <!-- Miniatura 3: Visão Geral -->
+                  <button type="button" data-src="avaliacao-1.jpg" data-badge="Foto Real de Cliente • Ao Lado da Bancada" class="gallery-thumb-btn opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-square bg-slate-100 border border-slate-200 relative group transition-all">
+                    <img src="avaliacao-1.jpg" alt="Foto de cliente: armário ao lado da bancada" class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                    <span class="absolute inset-x-0 bottom-0 bg-slate-900/85 text-[9px] font-bold text-white py-0.5 text-center block">Na Bancada</span>
+                  </button>
+
+                </div>
+              </div>
+
+              <!-- Destaques de Dimensões -->
+              <div class="grid grid-cols-3 gap-2 mt-3 text-center">
+                <div class="bg-slate-50 border border-slate-200 p-2 rounded-xl">
+                  <span class="block text-xs font-bold text-slate-800">78,5 cm</span>
+                  <span class="block text-[10px] text-slate-500">Altura total</span>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-2 rounded-xl">
+                  <span class="block text-xs font-bold text-slate-800">47 cm</span>
+                  <span class="block text-[10px] text-slate-500">Largura</span>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-2 rounded-xl">
+                  <span class="block text-xs font-bold text-slate-800">33 cm</span>
+                  <span class="block text-[10px] text-slate-500">Profundidade</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SEÇÃO DE PROBLEMA X SOLUÇÃO -->
+    <section class="py-16 sm:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal-on-scroll">
+          <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-rose-600 mb-2">
+            O Fim da Bagunça na Lavanderia
+          </h2>
+          <h3 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 tracking-tight">
+            Você ainda perde espaço e paciência com produtos jogados no chão?
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-3">
+            O espaço embaixo do tanque quase sempre se torna o canto mais feio e desorganizado da casa. Veja a diferença entre o caos do dia a dia e a solução inteligente.
+          </p>
+        </div>
+
+        <!-- Grid Comparativo: Problema vs Solução -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          
+          <!-- Card de Dor / Problema -->
+          <div class="reveal-on-scroll slide-right delay-150 bg-rose-50/70 border-2 border-rose-200 rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-soft relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-rose-500 text-white text-[11px] font-extrabold px-3 py-1 rounded-bl-xl uppercase tracking-wider">
+              Sem o Armário Nicho
+            </div>
+
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-rose-100 flex items-center justify-center text-rose-600 mb-5">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+              </div>
+
+              <h4 class="text-xl font-bold text-rose-950 mb-3">
+                A dor de uma lavanderia sem planejamento:
+              </h4>
+
+              <ul class="space-y-3.5 text-sm sm:text-base text-rose-900/90">
+                <li class="flex items-start gap-3">
+                  <span class="text-rose-500 font-bold text-lg leading-none">✕</span>
+                  <span><strong>Produtos jogados no chão:</strong> galões pesados ocupando passagem e pegando pó.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-rose-500 font-bold text-lg leading-none">✕</span>
+                  <span><strong>Sifão e canos expostos:</strong> estética pesada e desagradável para quem entra na lavanderia.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-rose-500 font-bold text-lg leading-none">✕</span>
+                  <span><strong>Pesadelo na hora da faxina:</strong> ter que agachar e arrastar galões pesados para passar pano.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-rose-500 font-bold text-lg leading-none">✕</span>
+                  <span><strong>Móveis planejados caros:</strong> ter que pagar marcenaria cara e esperar semanas por uma reforma.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-rose-200/80 text-xs font-semibold text-rose-700 text-center">
+              Sensação de desorganização contínua e esforço dobrado na limpeza.
+            </div>
+          </div>
+
+          <!-- Card de Solução Inteligente -->
+          <div class="reveal-on-scroll slide-left delay-300 bg-emerald-50/70 border-2 border-emerald-400 rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-soft relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-emerald-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-bl-xl uppercase tracking-wider">
+              Com o Armário Nicho Móvel
+            </div>
+
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-emerald-100 flex items-center justify-center text-emerald-600 mb-5">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+
+              <h4 class="text-xl font-bold text-emerald-950 mb-3">
+                A solução sob medida sem quebra-quebra:
+              </h4>
+
+              <ul class="space-y-3.5 text-sm sm:text-base text-emerald-950/90">
+                <li class="flex items-start gap-3">
+                  <span class="text-emerald-600 font-bold text-lg leading-none">✓</span>
+                  <span><strong>Tudo 100% oculto e protegido:</strong> esconde canos, baldes e produtos em um móvel elegante.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-emerald-600 font-bold text-lg leading-none">✓</span>
+                  <span><strong>Rodinhas facilitadoras:</strong> deslize o armário com apenas um toque na hora de lavar o piso.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-emerald-600 font-bold text-lg leading-none">✓</span>
+                  <span><strong>Resistência reforçada:</strong> estrutura em MDF/MDP 15mm feita para aguentar até 38 kg sem envergar.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-emerald-600 font-bold text-lg leading-none">✓</span>
+                  <span><strong>Instalação zero complicação:</strong> não precisa furar azulejos nem contratar marceneiro.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-emerald-200 text-xs font-semibold text-emerald-800 text-center">
+              Ambiente sofisticado, limpo e com sensação de espaço dobrado.
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Showcase Visual: Ambiente -->
+        <div class="mt-10 bg-slate-50 border border-slate-200/90 rounded-3xl p-6 sm:p-8 reveal-on-scroll shadow-soft">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+            <div class="md:col-span-6 rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-white group">
+              <img src="02.jpeg" alt="Lavanderia organizada com armário nicho para tanque (imagem ilustrativa)" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="md:col-span-6 space-y-3">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+                ✓ Integração Perfeita no Ambiente
+              </span>
+              <h4 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
+                Veja como o nicho se integra ao lado da máquina de lavar
+              </h4>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Ele preenche com precisão o vão embaixo da cuba do tanque sem atrapalhar a circulação, a abertura da lavadora nem o varal de roupas. Uma estética harmoniosa e funcional para qualquer área de serviço residencial.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-4 text-xs text-slate-600 font-semibold">
+                <span class="flex items-center gap-1 text-emerald-600">✓ Sem furar a parede</span>
+                <span class="flex items-center gap-1 text-emerald-600">✓ Sem quebrar azulejo</span>
+                <span class="flex items-center gap-1 text-emerald-600">✓ 100% Móvel com Rodinhas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner de Chamada Rápida -->
+        <div class="mt-12 text-center">
+          <a href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" target="_blank" rel="noopener noreferrer" class="btn-checkout inline-flex items-center gap-2 text-primary-700 hover:text-primary-800 font-bold text-sm sm:text-base underline decoration-primary-300 decoration-2 underline-offset-4">
+            Quero aproveitar o espaço do meu tanque agora com desconto →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. SEÇÃO DE BENEFÍCIOS E ESPECIFICAÇÕES (FEATURES) -->
+    <section class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-primary-600 mb-2">
+            Engenharia e Acabamento Premium
+          </h2>
+          <h3 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 tracking-tight">
+            Cada detalhe pensado para a durabilidade da sua lavanderia
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-3">
+            Diferente de organizadores plásticos frágeis que entortam com o peso, nosso nicho combina matéria-prima de marcenaria com mobilidade inteligente.
+          </p>
+        </div>
+
+        <!-- Grid de Features com Ícones -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          
+          <!-- Feature 1: Capacidade 38kg -->
+          <div class="bg-white p-7 rounded-2xl shadow-soft border border-slate-200/80 hover:border-primary-400 transition-all hover:shadow-card group">
+            <div class="w-14 h-14 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-primary-600 group-hover:text-white transition-all">
+              <!-- Ícone de Peso / Haltere / Carga -->
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6h18M3 18h18M5 6v12M19 6v12M9 6v12M15 6v12"/>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">Suporta até 38 kg</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Desenvolvido com estrutura reforçada para você guardar galões pesados de amaciante de 5L, sabão líquido e cloro sem medo de empenar.
+            </p>
+            <div class="mt-4 inline-flex items-center text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">
+              Carga pesada testada e garantida
+            </div>
+          </div>
+
+          <!-- Feature 2: MDF 15mm + Fita PVC -->
+          <div class="bg-white p-7 rounded-2xl shadow-soft border border-slate-200/80 hover:border-primary-400 transition-all hover:shadow-card group">
+            <div class="w-14 h-14 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-primary-600 group-hover:text-white transition-all">
+              <!-- Ícone de Qualidade / Camadas MDF -->
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">MDF/MDP 15 mm + Fita PVC</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Chapas grossas de MDF/MDP de alto padrão com acabamento em fita de borda de PVC, garantindo proteção contra a umidade típica da área de serviço. Fabricado em MDF ou MDP, conforme o estoque da fábrica, sempre com a mesma espessura de 15 mm e o mesmo acabamento.</p>
+            <div class="mt-4 inline-flex items-center text-xs font-semibold text-primary-700 bg-primary-50 px-2.5 py-1 rounded-md">
+              Acabamento de móvel sob medida
+            </div>
+          </div>
+
+          <!-- Feature 3: Rodinhas Práticas -->
+          <div class="bg-white p-7 rounded-2xl shadow-soft border border-slate-200/80 hover:border-primary-400 transition-all hover:shadow-card group">
+            <div class="w-14 h-14 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-primary-600 group-hover:text-white transition-all">
+              <!-- Ícone de Rodas / Movimento -->
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" stroke-width="2"/>
+                <circle cx="12" cy="12" r="3" stroke-width="2"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v3m0 12v3M3 12h3m12 0h3"/>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">Rodinhas Facilitadoras</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Chega de esforço! As 4 rodinhas permitem que você puxe o armário com uma única mão para passar o rodo, lavar o chão e recolocar no lugar em segundos.
+            </p>
+            <div class="mt-4 inline-flex items-center text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">
+              Não risca o porcelanato ou piso
+            </div>
+          </div>
+
+          <!-- Feature 4: Puxador de Alumínio -->
+          <div class="bg-white p-7 rounded-2xl shadow-soft border border-slate-200/80 hover:border-primary-400 transition-all hover:shadow-card group">
+            <div class="w-14 h-14 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-primary-600 group-hover:text-white transition-all">
+              <!-- Ícone de Alumínio / Design -->
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">Puxador em Perfil Alumínio</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Design contemporâneo que valoriza o ambiente. O alumínio anodizado não enferruja com vapores e umidade, garantindo visual impecável por anos.
+            </p>
+            <div class="mt-4 inline-flex items-center text-xs font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-md">
+              Não descasca e não enferruja
+            </div>
+          </div>
+
+          <!-- Feature 5: Dimensões Planejadas -->
+          <div class="bg-white p-7 rounded-2xl shadow-soft border border-slate-200/80 hover:border-primary-400 transition-all hover:shadow-card group">
+            <div class="w-14 h-14 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-primary-600 group-hover:text-white transition-all">
+              <!-- Ícone de Régua / Medidas -->
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16M8 6v12M16 6v12"/>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">Medidas Inteligentes</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Projetado especificamente para o vão de tanques com coluna ou suspensos: <strong>78,5 cm de altura, 47 cm de largura e 33 cm de profundidade</strong>.
+            </p>
+            <div class="mt-4 inline-flex items-center text-xs font-semibold text-primary-700 bg-primary-50 px-2.5 py-1 rounded-md">
+              Encaixe perfeito na maioria dos tanques
+            </div>
+          </div>
+
+          <!-- Feature 6: Montagem Rápida e Fácil -->
+          <div class="bg-white p-7 rounded-2xl shadow-soft border border-slate-200/80 hover:border-primary-400 transition-all hover:shadow-card group">
+            <div class="w-14 h-14 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-primary-600 group-hover:text-white transition-all">
+              <!-- Ícone de Ferramenta / Manual -->
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">Montagem Descomplicada</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              O armário é enviado com furações exatas, todas as ferragens necessárias e um manual ilustrado passo a passo para você montar sem dor de cabeça.
+            </p>
+            <div class="mt-4 inline-flex items-center text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">
+              Acompanha manual ilustrado
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tabela Rápida de Especificações Técnicas -->
+        <div class="mt-12 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-soft">
+          <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+            <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+            Ficha Técnica Resumida
+          </h4>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs sm:text-sm">
+            <div class="border-l-2 border-primary-500 pl-3">
+              <span class="text-slate-400 block text-[11px] uppercase font-bold">Material</span>
+              <span class="font-semibold text-slate-800">MDF/MDP 15mm + Borda PVC</span>
+            </div>
+            <div class="border-l-2 border-primary-500 pl-3">
+              <span class="text-slate-400 block text-[11px] uppercase font-bold">Dimensões (A x L x P)</span>
+              <span class="font-semibold text-slate-800">78,5 x 47 x 33 cm</span>
+            </div>
+            <div class="border-l-2 border-primary-500 pl-3">
+              <span class="text-slate-400 block text-[11px] uppercase font-bold">Capacidade de Peso</span>
+              <span class="font-semibold text-slate-800">Até 38 kg suportados</span>
+            </div>
+            <div class="border-l-2 border-primary-500 pl-3">
+              <span class="text-slate-400 block text-[11px] uppercase font-bold">Cor / Estilo</span>
+              <span class="font-semibold text-slate-800">Branco Fosco + Puxador Alumínio</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase Visual: Foto real de cliente -->
+        <div class="mt-8 bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-3xl p-6 sm:p-8 border border-slate-700 shadow-xl reveal-on-scroll">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-5 rounded-2xl overflow-hidden bg-slate-950/70 border border-slate-700/80 shadow-inner flex items-center justify-center p-3 group">
+              <img src="avaliacao-2.jpg" alt="Foto real de cliente: armário nicho para tanque montado" class="w-full h-auto max-h-96 object-contain rounded-xl group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="md:col-span-7 space-y-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-400/20 text-cyan-300 text-xs font-bold uppercase tracking-wider">
+                📷 Foto Real do Produto Montado
+              </span>
+              <h4 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Construção Sólida e Espaço Interno Generoso
+              </h4>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Veja o acabamento real em <strong>MDF/MDP Branco Fosco de 15 mm</strong>: o puxador em perfil de alumínio já vem fixado no topo com extrema firmeza, e a abertura interna profunda acomoda galões de 5 litros e caixas de sabão com folga.
+              </p>
+              <div class="grid grid-cols-2 gap-3 pt-2 text-xs text-slate-300 font-semibold">
+                <div class="flex items-center gap-2">
+                  <span class="text-emerald-400 font-bold">✓</span>
+                  <span>Puxador perfil em alumínio</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-emerald-400 font-bold">✓</span>
+                  <span>Bordas 100% seladas em PVC</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-emerald-400 font-bold">✓</span>
+                  <span>4 rodinhas suaves na base</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-emerald-400 font-bold">✓</span>
+                  <span>Furações de alta precisão</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. SEÇÃO DE DEMONSTRAÇÃO ANIMADA (SEM YOUTUBE - VÍDEO LOOP HTML5) -->
+    <section class="py-16 sm:py-24 bg-white border-b border-slate-200 overflow-hidden" id="demonstracao">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        
+        <!-- Header da Seção (Animado com Scroll Reveal Fade-in / Slide-up) -->
+        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 reveal-on-scroll">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3 shadow-xs">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Demonstração Prática Sem Cortes
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 tracking-tight">
+            Veja como é fácil organizar sua lavanderia
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+            Esqueça a força para puxar galões pesados. Com o sistema de 4 rodinhas giratórias, o armário desliza com a suavidade de um toque.
+          </p>
+        </div>
+
+        <!-- Grid: Showcase do Vídeo + Cards Explicativos com Scroll Reveal -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          
+          <!-- Coluna do Vídeo em Destaque (Showcase Estilo Moldura Premium) -->
+          <div class="lg:col-span-7 reveal-on-scroll scale-up delay-150">
+            <div class="relative rounded-3xl p-2 sm:p-3 bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 video-showcase-glow border border-slate-700">
+              
+              <!-- Barra de Status Superior do Player Mockup -->
+              <div class="flex items-center justify-between px-3 py-2 text-xs text-slate-300 border-b border-slate-800/80 mb-2">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>
+                  <span class="ml-2 text-[11px] text-slate-300 font-medium hidden sm:inline-block">Demonstração Prática • Armário Nicho em Uso</span>
+                </div>
+                <div class="inline-flex items-center gap-1.5 bg-emerald-500/20 text-emerald-300 font-bold px-2.5 py-0.5 rounded-full text-[10px]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                  LOOP AUTOMÁTICO
+                </div>
+              </div>
+
+              <!-- Container Responsivo de Vídeo (Efeito GIF Alta Definição) -->
+              <div class="relative rounded-2xl overflow-hidden aspect-[16/10] sm:aspect-video bg-slate-950 flex items-center justify-center shadow-inner">
+                
+                <!-- ============================================================== -->
+                <!-- VÍDEO DEMONSTRATIVO HTML5 (AUTOPLAY, LOOP, MUTED, PLAYSINLINE) -->
+                <!-- ============================================================== -->
+                <video 
+                  id="demo-video"
+                  autoplay 
+                  loop 
+                  muted 
+                  playsinline 
+                  controls
+                  preload="auto"
+                  class="w-full h-full object-cover">
+                  <!-- Vídeo demonstrativo oficial do produto -->
+                  <source src="demonstracao.mp4" type="video/mp4">
+                  <p class="text-slate-400 text-sm p-4 text-center">
+                    Seu navegador não suporta a tag de vídeo HTML5. <br>
+                    <a href="#oferta" class="text-primary-400 underline">Clique aqui para ver os detalhes da oferta</a>.
+                  </p>
+                </video>
+
+                <!-- Badge Flutuante no Canto Inferior do Vídeo -->
+                <div class="absolute bottom-3 left-3 bg-slate-900/80 backdrop-blur-md text-white text-[11px] font-semibold px-3 py-1.5 rounded-xl border border-white/10 flex items-center gap-2 shadow-lg">
+                  <svg class="w-3.5 h-3.5 text-primary-400 animate-spin" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+                  </svg>
+                  <span>Reprodução Contínua • Movimento 360° das Rodinhas</span>
+                </div>
+
+              </div>
+
+              <!-- Rodapé da Moldura -->
+              <div class="pt-2.5 pb-1 px-3 flex items-center justify-between text-[11px] text-slate-400">
+                <span>✓ Simulação real: Lavanderia padrão residencial</span>
+                <span class="text-emerald-400 font-semibold">Deslize 100% Suave</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Coluna de Destaques Estáticos com Animação Scroll Reveal -->
+          <div class="lg:col-span-5 space-y-4">
+            
+            <!-- Card 1: Puxar sem esforço -->
+            <div class="reveal-on-scroll slide-left delay-200 bg-slate-50 border border-slate-200/90 rounded-2xl p-5 hover:border-primary-400 transition-all hover:shadow-card group">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 text-primary-600 flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-primary-600 group-hover:text-white transition-all shadow-xs">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" stroke-width="2"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-base mb-1">
+                    Deslize com apenas uma mão
+                  </h4>
+                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                    As rodinhas reforçadas distribuem o peso perfeitamente. Mesmo carregado com 38 kg, você puxa sem arranhar o piso nem forçar as costas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Esconde canos e sifão -->
+            <div class="reveal-on-scroll slide-left delay-300 bg-slate-50 border border-slate-200/90 rounded-2xl p-5 hover:border-primary-400 transition-all hover:shadow-card group">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 text-primary-600 flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-primary-600 group-hover:text-white transition-all shadow-xs">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-base mb-1">
+                    Esconde sifão, canos e torneiras baixas
+                  </h4>
+                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                    Sua lavanderia ganha visual de revista. Toda a tubulação e produtos abertos ficam 100% fora do campo de visão de visitas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Faxina em metade do tempo -->
+            <div class="reveal-on-scroll slide-left delay-400 bg-slate-50 border border-slate-200/90 rounded-2xl p-5 hover:border-primary-400 transition-all hover:shadow-card group">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 text-emerald-600 flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-emerald-600 group-hover:text-white transition-all shadow-xs">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-base mb-1">
+                    Faxina diária sem sofrimento
+                  </h4>
+                  <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                    Passe o rodo ou o mop com facilidade embaixo do tanque. Basta puxar o nicho, limpar o piso e colocá-lo de volta em menos de 10 segundos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA Direto da Seção -->
+            <div class="reveal-on-scroll slide-left delay-500 pt-2">
+              <a href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" target="_blank" rel="noopener noreferrer" class="btn-checkout w-full inline-flex items-center justify-center gap-2 bg-cta hover:bg-cta-hover text-white font-extrabold text-sm py-3 px-6 rounded-xl shadow-md transition-all">
+                <span>QUERO ESSA PRATICIDADE NA MINHA CASA</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. SEÇÃO DE PROVA SOCIAL (DEPOIMENTOS) -->
+    <section class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+          <div class="flex items-center justify-center gap-1 text-amber-400 mb-2">
+            ★★★★★
+          </div>
+          <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-slate-500 mb-2">
+            Avaliações Reais de Clientes
+          </h2>
+          <h3 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 tracking-tight">
+            Quem comprou, aprovou e transformou a lavanderia
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Fotos e comentários de clientes do nosso anúncio no Mercado Livre:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
+          <div class="reveal-on-scroll bg-white rounded-2xl shadow-soft border border-slate-200/90 overflow-hidden flex flex-col hover:shadow-card transition-all">
+            <img src="avaliacao-2.jpg" alt="Foto de cliente: armário embaixo do tanque" class="w-full h-72 object-cover" loading="lazy">
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-400 text-base tracking-tighter">★★★★☆</div>
+                <span class="text-[11px] font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Avaliação no Mercado Livre</span>
+              </div>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed italic">"Bom. Cumpre o que promete. Esconde a bagunça..."</p>
+              <p class="text-slate-400 text-xs pt-3 border-t border-slate-100">Cliente Mercado Livre • Brasil • Foto enviada pelo cliente</p>
+            </div>
+          </div>
+          <div class="reveal-on-scroll bg-white rounded-2xl shadow-soft border border-slate-200/90 overflow-hidden flex flex-col hover:shadow-card transition-all">
+            <img src="avaliacao-1.jpg" alt="Foto de cliente: armário ao lado da bancada" class="w-full h-72 object-cover" loading="lazy">
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-400 text-base tracking-tighter">★★★★★</div>
+                <span class="text-[11px] font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Avaliação no Mercado Livre</span>
+              </div>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed italic">"Cumpriu com a proposta. Podia vir furado."</p>
+              <p class="text-slate-400 text-xs pt-3 border-t border-slate-100">Cliente Mercado Livre • Brasil • Foto enviada pelo cliente</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. OFERTA IRRESISTÍVEL E CHECKOUT (ASAAS PAGAMENTOS) -->
+    <section id="oferta" class="py-16 sm:py-24 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 text-white relative overflow-hidden">
+      
+      <!-- Efeito de luz ambiente -->
+      <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary-600/20 blur-3xl rounded-full pointer-events-none"></div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 relative">
+        
+        <div class="text-center mb-10">
+          <span class="inline-block bg-amber-500/20 border border-amber-500/40 text-amber-400 text-xs font-black uppercase px-4 py-1.5 rounded-full tracking-wider mb-3">
+            🚚 FRETE GRÁTIS PARA SÃO PAULO CAPITAL
+          </span>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight">
+            Garanta o Seu Armário Nicho
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mt-3">
+            De R$ 297,90 por <strong>R$ 199,90</strong>. Receba o kit completo com garantia de 30 dias. Frete grátis para São Paulo capital; para outras cidades, consulte pelo WhatsApp.
+          </p>
+        </div>
+
+        <!-- CARD PRINCIPAL DE PREÇO E CHECKOUT -->
+        <div class="bg-slate-800/90 border border-amber-500/30 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl relative">
+          
+          <!-- Selo Flutuante Topo -->
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-slate-950 font-black text-xs uppercase px-4 py-1.5 rounded-full shadow-lg tracking-wider">
+            Economia de R$ 98,00 • Pix ou 3x sem juros
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Coluna de Benefícios da Oferta -->
+            <div class="lg:col-span-7 space-y-4">
+              <div class="flex items-center gap-3.5">
+                <img src="avaliacao-2.jpg" alt="Armário Nicho para Tanque" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-slate-700 shadow-md flex-shrink-0">
+                <div>
+                  <h3 class="text-xl sm:text-2xl font-black text-white leading-tight">
+                    Armário Nicho para Tanque com Rodinhas
+                  </h3>
+                  <span class="text-xs text-amber-400 font-bold block mt-0.5">MDF/MDP 15mm • Puxador em Alumínio</span>
+                </div>
+              </div>
+              
+              <div class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span>Em MDF/MDP 15mm Branco Fosco + Borda PVC</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span>Kit com 4 rodinhas reforçadas inclusas</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span>Puxador elegante em perfil de alumínio</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span>Manual detalhado com ferragens para montagem</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span>Garantia total de 30 dias contra defeitos</span>
+                </div>
+              </div>
+
+              <!-- Frete -->
+              <div class="bg-slate-900/90 rounded-xl p-3 border border-slate-700 text-xs mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                <span class="text-emerald-400 font-bold">🚚 Frete grátis para São Paulo capital</span>
+                <a href="https://wa.me/5511927629177?text=Ol%C3%A1!%20Quero%20calcular%20o%20frete%20do%20Arm%C3%A1rio%20Nicho%20para%20Tanque.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer" class="text-[#25D366] font-bold underline">Outra cidade? Calcule no WhatsApp</a>
+              </div>
+            </div>
+
+            <!-- Coluna de Preço e Ação -->
+            <div class="lg:col-span-5 bg-slate-900/80 p-6 rounded-2xl border border-slate-700/80 text-center">
+              
+              <div class="text-slate-400 text-xs sm:text-sm line-through">
+                De R$ 297,90
+              </div>
+
+              <div class="text-xs text-amber-400 font-bold uppercase tracking-wider mt-1">
+                Por apenas:
+              </div>
+
+              <!-- Preço Somente à Vista -->
+              <div class="my-2">
+                <span class="text-xs sm:text-sm font-semibold text-slate-300">R$</span>
+                <span class="text-4xl sm:text-5xl font-black text-white tracking-tight">199</span>
+                <span class="text-lg font-bold text-slate-300">,90</span>
+                <span class="block text-xs font-bold text-emerald-400 mt-1">
+                  à vista no Pix, boleto ou cartão
+                </span>
+              </div>
+
+              <div class="text-xs text-slate-300 border-t border-slate-800 pt-2 mb-4 flex items-center justify-center gap-1.5">
+                <svg class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>ou 3x de R$ 66,63 sem juros no cartão</span>
+              </div>
+
+              <!-- ============================================================== -->
+              <!-- REQUISITO TÉCNICO: BOTÃO DE CHECKOUT ASAAS PAGAMENTOS         -->
+              <!-- Link de pagamento direto do Asaas configurado no href:        -->
+              <!-- ============================================================== -->
+              <a 
+                id="btn-checkout" 
+                href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="btn-checkout w-full inline-flex flex-col items-center justify-center bg-cta hover:bg-cta-hover text-white py-4 px-6 rounded-xl font-black text-lg transition-all shadow-glow hover:shadow-2xl transform active:scale-95 group">
+                <span class="flex items-center gap-2">
+                  <span>COMPRAR À VISTA (PIX)</span>
+                  <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                  </svg>
+                </span>
+                <span class="text-[11px] font-normal text-emerald-100 mt-0.5">
+                  Ambiente Seguro Asaas Pagamentos
+                </span>
+              </a>
+
+              <a href="https://www.asaas.com/000/c/oy4aqzm216sk8id3" target="_blank" rel="noopener noreferrer" class="btn-checkout mt-3 w-full inline-flex items-center justify-center border-2 border-emerald-400 text-emerald-300 hover:bg-emerald-400/10 py-3 px-4 rounded-xl font-extrabold text-sm transition-all">
+                PARCELAR EM 3X SEM JUROS NO CARTÃO
+              </a>
+
+              <!-- Ícone e Selo Oficial Asaas Pagamentos -->
+              <div class="mt-4 flex flex-col items-center justify-center gap-2">
+                <div class="flex items-center gap-2 text-xs text-slate-300">
+                  <span>Processado com a segurança de:</span>
+                  <!-- Badge Asaas Pagamentos -->
+                  <div class="inline-flex items-center gap-1.5 bg-[#0030b8]/25 border border-[#2b59ff]/40 text-blue-300 px-2.5 py-0.5 rounded font-bold text-xs">
+                    <svg class="w-4 h-4 fill-current text-blue-400" viewBox="0 0 24 24">
+                      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-5-5 1.41-1.41L11 14.17l7.59-7.59L20 8l-9 9z"/>
+                    </svg>
+                    Asaas Pagamentos
+                  </div>
+                </div>
+
+                <!-- Formas de Pagamento Aceitas -->
+                <div class="flex items-center justify-center gap-2 text-[10px] text-slate-400 flex-wrap">
+                  <span class="bg-slate-800 px-2.5 py-0.5 rounded border border-slate-700 text-slate-200 font-semibold">Pix</span>
+                  <span class="bg-slate-800 px-2.5 py-0.5 rounded border border-slate-700 text-slate-200 font-semibold">Boleto</span>
+                  <span class="bg-slate-800 px-2.5 py-0.5 rounded border border-slate-700 text-slate-200 font-semibold">Cartão em até 3x sem juros</span>
+                  <span class="bg-slate-800 px-2 py-0.5 rounded border border-slate-700 text-slate-400">SSL 256-Bit</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- BOX DE GARANTIA INCONDICIONAL DE 30 DIAS -->
+        <div class="mt-10 bg-slate-800/50 border border-slate-700 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6">
+          <div class="w-20 h-20 flex-shrink-0 rounded-2xl bg-gradient-to-tr from-amber-500 to-amber-300 text-slate-900 flex flex-col items-center justify-center font-black p-2 text-center shadow-lg">
+            <span class="text-2xl leading-none">30</span>
+            <span class="text-[9px] uppercase tracking-wider font-extrabold">Dias de</span>
+            <span class="text-[9px] uppercase tracking-wider font-extrabold">Garantia</span>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-white mb-1">
+              Risco Zero para Você: Teste por 30 Dias!
+            </h4>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Temos tanta certeza da qualidade do MDF/MDP de 15mm e da facilidade que este armário trará para sua rotina, que você tem <strong>30 dias de garantia incondicional</strong>. Se o armário não couber ou não atender às suas expectativas, você recebe 100% do seu dinheiro de volta sem burocracia. E ainda tem o direito de desistir em até 7 dias após receber, conforme o Código de Defesa do Consumidor. <a href="reembolso.html" class="underline text-amber-300">Ver política de trocas</a>.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. FAQ (PERGUNTAS FREQUENTES) -->
+    <section class="py-16 sm:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-primary-600 mb-2">
+            Tire Suas Dúvidas
+          </h2>
+          <h3 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 tracking-tight">
+            Perguntas Frequentes
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Veja as respostas para as perguntas mais comuns antes de finalizar sua compra.
+          </p>
+        </div>
+
+        <!-- Accordion FAQ -->
+        <div class="space-y-4" id="faq-accordion">
+          
+          <!-- Pergunta 1: Medidas -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all bg-slate-50/50 faq-item">
+            <button class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center gap-4 focus:outline-none faq-btn" aria-expanded="false">
+              <span class="text-base sm:text-lg">Quais são as medidas exatas do armário?</span>
+              <span class="faq-icon text-primary-600 text-xl font-bold transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 pt-1 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-100">
+              O Armário Nicho possui: <strong>78,5 cm de altura</strong> (já considerando as rodinhas), <strong>47 cm de largura</strong> e <strong>33 cm de profundidade</strong>. Essas medidas foram milimetricamente projetadas para caber perfeitamente no espaço padrão da grande maioria dos tanques de lavar roupas.
+            </div>
+          </div>
+
+          <!-- Pergunta 2: Cabe debaixo de qualquer tanque? -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all bg-slate-50/50 faq-item">
+            <button class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center gap-4 focus:outline-none faq-btn" aria-expanded="false">
+              <span class="text-base sm:text-lg">Cabe debaixo de qualquer modelo de tanque?</span>
+              <span class="faq-icon text-primary-600 text-xl font-bold transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 pt-1 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-100">
+              Ele cabe na maioria absoluta dos tanques convencionais (de cerâmica, inox, mármore sintético ou plástico) tanto os com coluna central quanto os suspensos na parede. <strong>Recomendamos medir o vão livre</strong> da sua lavanderia com uma trena ou fita métrica: basta certificar-se de ter pelo menos 79 cm de altura e 48 cm de largura para um encaixe confortável.
+            </div>
+          </div>
+
+          <!-- Pergunta 3: É difícil de montar? -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all bg-slate-50/50 faq-item">
+            <button class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center gap-4 focus:outline-none faq-btn" aria-expanded="false">
+              <span class="text-base sm:text-lg">É difícil de montar? Preciso de marceneiro?</span>
+              <span class="faq-icon text-primary-600 text-xl font-bold transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 pt-1 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-100">
+              <strong>Não precisa contratar ninguém!</strong> O móvel é enviado desmontado para garantir transporte seguro, e acompanha todas as cavilhas, parafusos e um manual de instruções ilustrado e intuitivo. Uma simples chave Philips é tudo o que você precisa para montá-lo em menos de 20 minutos.
+            </div>
+          </div>
+
+          <!-- Pergunta 4: Suporta galões pesados mesmo? -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all bg-slate-50/50 faq-item">
+            <button class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center gap-4 focus:outline-none faq-btn" aria-expanded="false">
+              <span class="text-base sm:text-lg">Aguenta peso de galões de 5 litros?</span>
+              <span class="faq-icon text-primary-600 text-xl font-bold transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 pt-1 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-100">
+              Sim! Ele suporta <strong>até 38 kg distribuídos</strong>. As chapas de MDF/MDP 15mm de primeira linha e o conjunto de rodinhas reforçadas foram dimensionados especificamente para suportar múltiplos galões pesados de sabão, amaciante, cloro e desinfetante sem envergar.
+            </div>
+          </div>
+
+          <!-- Pergunta 5: Como funciona o pagamento? É seguro? -->
+          <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all bg-slate-50/50 faq-item">
+            <button class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center gap-4 focus:outline-none faq-btn" aria-expanded="false">
+              <span class="text-base sm:text-lg">Como funciona a compra e o pagamento? É seguro?</span>
+              <span class="faq-icon text-primary-600 text-xl font-bold transition-transform duration-300">+</span>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 pt-1 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-100">
+              A sua compra é 100% blindada e processada pelo <strong>Asaas Pagamentos</strong> (uma das principais instituições de pagamento autorizadas pelo Banco Central). Você pode pagar <strong>R$ 199,90 à vista</strong> no <strong>Pix</strong>, <strong>Boleto</strong> ou <strong>Cartão</strong>, ou parcelar em <strong>até 3x de R$ 66,63 sem juros</strong> no cartão. Seus dados financeiros são transmitidos sob criptografia de ponta a ponta e nunca são armazenados por nós.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BANNER FINAL DE CONVERSÃO -->
+    <section class="py-12 bg-primary-700 text-white text-center">
+      <div class="max-w-4xl mx-auto px-4">
+        <h3 class="text-2xl sm:text-3xl font-black mb-3">
+          Pronta para ter uma lavanderia bonita, limpa e prática?
+        </h3>
+        <p class="text-primary-100 text-sm sm:text-base mb-6 max-w-xl mx-auto">
+          Frete grátis para São Paulo capital, Pix ou 3x sem juros e garantia total de 30 dias.
+        </p>
+        <a href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" target="_blank" rel="noopener noreferrer" class="btn-checkout inline-flex items-center gap-3 bg-cta hover:bg-cta-hover text-white text-base sm:text-lg font-black py-4 px-8 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+          <span>GARANTIR MEU ARMÁRIO NICHO AGORA</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ COMPLETO COM INFORMAÇÕES DE CONFIANÇA -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 pb-8 border-b border-slate-800">
+        
         <div>
-          <p class="estrelas">★★★★★</p>
-          <p>"Cumpriu com a proposta. Podia vir furado."</p>
-          <p class="quem">Cliente Mercado Livre · Brasil</p>
+          <div class="flex items-center gap-2 mb-3">
+            <div class="w-7 h-7 rounded bg-primary-600 flex items-center justify-center text-white font-bold text-sm">
+              M
+            </div>
+            <span class="font-extrabold text-white text-base">Multi<span class="text-primary-500">Lojas</span></span>
+          </div>
+          <p class="text-slate-400 leading-relaxed text-xs">
+            Especialistas em soluções inteligentes para aproveitamento de espaço e organização da área de serviço e lavanderia.
+          </p>
+        </div>
+
+        <div>
+          <h5 class="text-white font-bold text-sm mb-3">Segurança e Pagamentos</h5>
+          <p class="text-slate-400 text-xs leading-relaxed mb-3">
+            Pagamentos auditados e intermediados pela Asaas com criptografia SSL de 256 bits.
+          </p>
+          <div class="flex items-center gap-2 text-slate-300 font-bold">
+            <span class="bg-slate-900 border border-slate-800 px-2 py-1 rounded">ASAAS PAGAMENTOS</span>
+            <span class="bg-slate-900 border border-slate-800 px-2 py-1 rounded">SSL SEGURO</span>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="text-white font-bold text-sm mb-3">Atendimento e Suporte</h5>
+          <p class="text-slate-400 text-xs leading-relaxed mb-3">
+            Dúvidas sobre o produto, entrega ou medidas? Fale agora mesmo com nossa equipe de atendimento direto no WhatsApp!
+          </p>
+          <!-- BOTÃO WHATSAPP DIRETO NO RODAPÉ -->
+          <a 
+            id="whatsapp-link-footer"
+            href="https://wa.me/5511927629177?text=Ol%C3%A1%2C%20gostaria%20de%20tirar%20d%C3%BAvidas%20sobre%20o%20Arm%C3%A1rio%20Nicho" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="whatsapp-contact-link inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs py-2.5 px-4 rounded-xl transition-all shadow-md transform hover:-translate-y-0.5">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+            <span>Chamar no WhatsApp</span>
+          </a>
+          <p class="text-[11px] text-slate-400 mt-2">
+            Atendimento 24 horas pelo WhatsApp<br>multilojasvariedades@gmail.com
+          </p>
+        </div>
+
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-4">
+        <div>
+          © 2026 MultiLojas e Variedades Ltda. CNPJ: 56.321.218/0001-00 • Rua Sirido, 16, Vila Antonieta, São Paulo - SP
+        </div>
+        <div class="flex gap-4">
+          <a href="termos.html" class="hover:text-slate-300">Termos de Uso</a>
+          <a href="privacidade.html" class="hover:text-slate-300">Política de Privacidade</a>
+          <a href="reembolso.html" class="hover:text-slate-300">Políticas de Reembolso</a>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- FRETE -->
-<section>
-  <div class="wrap">
-    <div class="frete">
-      <p class="grande">🚚 Frete grátis para São Paulo capital</p>
-      <p style="color:var(--suave);margin:0 0 14px">Mora em outra cidade? Mande seu CEP no WhatsApp e calculamos o frete na hora.</p>
-      <a class="btn btn-zap" href="https://wa.me/5511927629177?text=Ol%C3%A1!%20Quero%20calcular%20o%20frete%20do%20Arm%C3%A1rio%20Nicho%20para%20Tanque.%20Meu%20CEP%20%C3%A9%3A%20">Calcular meu frete no WhatsApp</a>
-      <p style="font-size:13px;color:var(--suave);margin:8px 0 0">Atendimento 24 horas, todos os dias</p>
+  <!-- BARRA DE COMPRA FIXA MOBILE -->
+  <aside id="sticky-mobile-cta" class="fixed bottom-0 inset-x-0 bg-slate-900/95 text-white backdrop-blur-md border-t border-amber-500/40 p-3 z-50 flex items-center justify-between shadow-2xl transition-transform duration-300 translate-y-full md:hidden">
+    <div class="flex flex-col">
+      <div class="flex items-center gap-1.5">
+        <span class="bg-emerald-400 text-slate-950 font-black text-[9px] px-1.5 py-0.5 rounded leading-none">FRETE GRÁTIS SP</span>
+        <span class="text-[10px] text-slate-400 line-through">R$ 297,90</span>
+      </div>
+      <span class="text-base font-black text-white">
+        R$ 199,90 <span class="text-[10px] font-bold text-emerald-400">no Pix</span>
+      </span>
+      <span class="text-[10px] text-slate-400">ou 3x de R$ 66,63 sem juros</span>
     </div>
-  </div>
-</section>
+    <a href="https://www.asaas.com/000/c/aoh04aq8m336hq4p" target="_blank" rel="noopener noreferrer" class="btn-checkout bg-cta hover:bg-cta-hover text-white text-xs font-black py-2.5 px-4 rounded-lg shadow-md flex items-center gap-1.5 active:scale-95">
+      <span>COMPRAR AGORA</span>
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+    </a>
+  </aside>
 
-<!-- GARANTIA -->
-<section class="fundo">
-  <div class="wrap">
-    <div class="garantia">
-      <div class="selo">30<br>DIAS</div>
-      <h2>Garantia de satisfação de 30 dias</h2>
-      <p>Se não gostar do armário, devolva em até 30 dias após receber e devolvemos o valor pago. Você também tem o direito de desistir da compra em até 7 dias, conforme o Código de Defesa do Consumidor. Peça danificada no transporte? Mandamos a reposição sem custo.</p>
-      <p><a href="reembolso.html">Ver política de trocas e reembolso</a></p>
-    </div>
-  </div>
-</section>
+  <!-- BOTÃO FLUTUANTE WHATSAPP (CONVERSÃO & SUPORTE RÁPIDO) -->
+  <a 
+    id="whatsapp-floating-btn"
+    href="https://wa.me/5511927629177?text=Ol%C3%A1%21%20Gostaria%20de%20tirar%20d%C3%BAvidas%20sobre%20o%20Arm%C3%A1rio%20Nicho." 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    aria-label="Atendimento pelo WhatsApp"
+    class="whatsapp-contact-link fixed bottom-20 md:bottom-6 right-4 sm:right-6 z-40 bg-[#25D366] hover:bg-[#20ba5a] text-white p-3 sm:py-3 sm:px-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-105 active:scale-95 flex items-center gap-2.5 group">
+    <svg class="w-6 h-6 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+    </svg>
+    <span class="hidden sm:inline-block text-xs font-bold whitespace-nowrap">Dúvidas? Fale no WhatsApp</span>
+  </a>
 
-<!-- PERGUNTAS -->
-<section>
-  <div class="wrap">
-    <h2>Perguntas frequentes</h2>
-    <details><summary>Cabe embaixo do meu tanque?</summary><p>O armário tem 78,5 cm de altura, 47 cm de largura e 33 cm de profundidade. Meça o espaço embaixo do seu tanque. Se tiver dúvida, mande a medida no WhatsApp que a gente confirma.</p></details>
-    <details><summary>É difícil de montar?</summary><p>Não. Vai desmontado, com manual passo a passo e todas as ferragens. A montagem é feita em casa com uma chave de fenda.</p></details>
-    <details><summary>Precisa furar a parede?</summary><p>Não. O armário fica apoiado no chão sobre as rodinhas, sem furos na parede.</p></details>
-    <details><summary>Quanto custa o frete?</summary><p>Grátis para São Paulo capital. Para outras cidades, mande seu CEP no WhatsApp e calculamos na hora.</p></details>
-    <details><summary>Quais as formas de pagamento?</summary><p>R$ 199,90 à vista no Pix, boleto ou cartão, ou em até 3x de R$ 66,63 sem juros no cartão. O pagamento é feito em ambiente seguro do Asaas.</p></details>
-    <details><summary>E se eu não gostar?</summary><p>Você tem 30 dias de garantia de satisfação e o direito de desistir em até 7 dias após receber.</p></details>
-  </div>
-</section>
-
-<!-- CHAMADA FINAL -->
-<section class="fundo">
-  <div class="wrap final">
-    <h2>Deixe sua lavanderia organizada hoje</h2>
-    <div class="preco">R$ 199,90 <small>no Pix</small></div>
-    <div class="formas">ou 3x de R$ 66,63 sem juros no cartão</div>
-    <a class="btn btn-principal" href="https://www.asaas.com/000/c/aoh04aq8m336hq4p">COMPRAR À VISTA (PIX)</a>
-    <a class="btn btn-secundario" href="https://www.asaas.com/000/c/oy4aqzm216sk8id3">PARCELAR EM 3X SEM JUROS NO CARTÃO</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <p><strong>MultiLojas e Variedades Ltda</strong> · CNPJ 56.321.218/0001-00</p>
-    <p>Rua Sirido, 16, Vila Antonieta, São Paulo - SP</p>
-    <p>WhatsApp <a href="https://wa.me/5511927629177">(11) 92762-9177</a> · <a href="mailto:multilojasvariedades@gmail.com">multilojasvariedades@gmail.com</a></p>
-    <p><a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="reembolso.html">Trocas e Reembolso</a></p>
-    <p>© 2026 MultiLojas</p>
-  </div>
-</footer>
-
-<a class="zap-fixo" href="https://wa.me/5511927629177?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Arm%C3%A1rio%20Nicho%20para%20Tanque.">💬 WhatsApp</a>
-
+  <!-- Script Principal -->
+  <script src="main.js"></script>
 </body>
 </html>
+
